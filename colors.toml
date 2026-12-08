@@ -34,3 +34,9 @@ bright_green = "#4ad968"
 bright_cyan = "#6dd9ff"
 bright_blue = "#5cb8ff"
 bright_magenta = "#ea8dff"
+
+splash_background = "#000000"
+splash_foreground = "#ffffff"
+splash_accent = "#ffffff"
+
+icon_mark = "#ffd600"
